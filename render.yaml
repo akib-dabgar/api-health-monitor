@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: api-health-monitor-backend
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MONGO_URI
+        value: mongodb+srv://api-helth-dev:api-helth-dev@cluster0.fqghs.mongodb.net/api_health_monitor?appName=Cluster0
+      - key: NODE_ENV
+        value: production
+      - key: CLIENT_URL
+        value: https://api-health-monitor.vercel.app

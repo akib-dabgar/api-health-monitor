@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: api-health-monitor-backend
+    name: api_health_monitor_backend
     runtime: node
     rootDir: backend
     buildCommand: npm install
